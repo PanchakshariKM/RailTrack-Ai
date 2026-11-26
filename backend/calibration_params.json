@@ -1,0 +1,132 @@
+{
+  "calibrated": true,
+  "method": "conformal_residuals",
+  "phase": 2,
+  "intervalLevel": 0.8,
+  "sample_count": 264,
+  "train_period": "2024-01-15 to 2024-01-17 (120 journeys)",
+  "calibration_period": "2024-01-18 (40 journeys)",
+  "evaluation_period": "2024-01-19 (40 journeys)",
+  "global_quantile": 5.06,
+  "horizon_quantiles": {
+    "1": 4.76,
+    "2": 5.88,
+    "3": 5.34,
+    "4": 5.23,
+    "5": 5.97,
+    "6": 5.06,
+    "7": 5.53,
+    "8": 4.64
+  },
+  "metrics": {
+    "train_journeys": 120,
+    "cal_journeys": 40,
+    "test_journeys": 40,
+    "cal_samples": 264,
+    "test_samples": 268,
+    "mae": 3.02,
+    "rmse": 3.96,
+    "median_ae": 2.49,
+    "empirical_coverage": 87.69,
+    "mean_interval_width": 10.58,
+    "winkler_score": 14.04,
+    "h1_metrics": {
+      "mae": 2.56,
+      "rmse": 3.2,
+      "median_ae": 2.02,
+      "coverage": 87.5,
+      "width": 9.41,
+      "winkler": 11.38
+    },
+    "horizon_breakdown": {
+      "1": {
+        "cal_samples": 40,
+        "quantile": 4.76,
+        "test_samples": 40,
+        "mae": 2.56,
+        "rmse": 3.2,
+        "median_ae": 2.02,
+        "empirical_coverage": 87.5,
+        "mean_width": 9.41,
+        "winkler_score": 11.38
+      },
+      "2": {
+        "cal_samples": 40,
+        "quantile": 5.88,
+        "test_samples": 40,
+        "mae": 2.94,
+        "rmse": 3.96,
+        "median_ae": 2.49,
+        "empirical_coverage": 92.5,
+        "mean_width": 11.71,
+        "winkler_score": 14.57
+      },
+      "3": {
+        "cal_samples": 40,
+        "quantile": 5.34,
+        "test_samples": 40,
+        "mae": 3.4,
+        "rmse": 4.44,
+        "median_ae": 2.85,
+        "empirical_coverage": 80.0,
+        "mean_width": 10.64,
+        "winkler_score": 15.22
+      },
+      "4": {
+        "cal_samples": 35,
+        "quantile": 5.23,
+        "test_samples": 36,
+        "mae": 3.4,
+        "rmse": 4.26,
+        "median_ae": 2.94,
+        "empirical_coverage": 80.56,
+        "mean_width": 10.4,
+        "winkler_score": 14.33
+      },
+      "5": {
+        "cal_samples": 31,
+        "quantile": 5.97,
+        "test_samples": 32,
+        "mae": 2.92,
+        "rmse": 3.8,
+        "median_ae": 2.46,
+        "empirical_coverage": 93.75,
+        "mean_width": 11.87,
+        "winkler_score": 14.62
+      },
+      "6": {
+        "cal_samples": 28,
+        "quantile": 5.06,
+        "test_samples": 29,
+        "mae": 2.96,
+        "rmse": 4.02,
+        "median_ae": 2.64,
+        "empirical_coverage": 93.1,
+        "mean_width": 10.08,
+        "winkler_score": 14.06
+      },
+      "7": {
+        "cal_samples": 26,
+        "quantile": 5.53,
+        "test_samples": 26,
+        "mae": 3.02,
+        "rmse": 4.0,
+        "median_ae": 2.45,
+        "empirical_coverage": 92.31,
+        "mean_width": 11.04,
+        "winkler_score": 14.77
+      },
+      "8": {
+        "cal_samples": 24,
+        "quantile": 4.64,
+        "test_samples": 25,
+        "mae": 2.94,
+        "rmse": 3.92,
+        "median_ae": 2.29,
+        "empirical_coverage": 84.0,
+        "mean_width": 9.28,
+        "winkler_score": 13.66
+      }
+    }
+  }
+}
